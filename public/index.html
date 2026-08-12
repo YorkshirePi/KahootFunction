@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Join a Quiz — Kahoot Function</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <!-- Join screen -->
+    <div class="screen" id="join-screen">
+      <h1 class="logo">Kahoot Function</h1>
+      <p class="tagline">Live multiplayer quizzes</p>
+
+      <form class="card" id="join-form">
+        <input
+          id="pin"
+          inputmode="numeric"
+          autocomplete="off"
+          placeholder="Game PIN"
+          maxlength="6"
+          required
+        />
+        <input
+          id="name"
+          autocomplete="off"
+          placeholder="Nickname"
+          maxlength="20"
+          required
+        />
+        <button type="submit" class="primary">Enter</button>
+        <div class="error" id="join-error"></div>
+      </form>
+
+      <p class="footer-note">
+        Hosting the game instead?
+        <a href="/host.html" style="color: #fff">Open the host screen →</a>
+      </p>
+    </div>
+
+    <!-- Game screen: player.js renders the current phase here -->
+    <div class="screen hidden" id="game-screen"></div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/player.js"></script>
+  </body>
+</html>

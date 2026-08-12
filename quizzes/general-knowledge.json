@@ -1,0 +1,55 @@
+{
+  "title": "General Knowledge",
+  "questions": [
+    {
+      "question": "What is the capital of Australia?",
+      "timeLimit": 20,
+      "answers": [
+        { "text": "Sydney", "correct": false },
+        { "text": "Canberra", "correct": true },
+        { "text": "Melbourne", "correct": false },
+        { "text": "Perth", "correct": false }
+      ]
+    },
+    {
+      "question": "How many continents are there on Earth?",
+      "timeLimit": 15,
+      "answers": [
+        { "text": "5", "correct": false },
+        { "text": "6", "correct": false },
+        { "text": "7", "correct": true },
+        { "text": "8", "correct": false }
+      ]
+    },
+    {
+      "question": "Which planet is known as the Red Planet?",
+      "timeLimit": 15,
+      "answers": [
+        { "text": "Venus", "correct": false },
+        { "text": "Jupiter", "correct": false },
+        { "text": "Mars", "correct": true },
+        { "text": "Saturn", "correct": false }
+      ]
+    },
+    {
+      "question": "What is the largest ocean on Earth?",
+      "timeLimit": 20,
+      "answers": [
+        { "text": "Atlantic", "correct": false },
+        { "text": "Indian", "correct": false },
+        { "text": "Arctic", "correct": false },
+        { "text": "Pacific", "correct": true }
+      ]
+    },
+    {
+      "question": "Who painted the Mona Lisa?",
+      "timeLimit": 20,
+      "answers": [
+        { "text": "Vincent van Gogh", "correct": false },
+        { "text": "Leonardo da Vinci", "correct": true },
+        { "text": "Pablo Picasso", "correct": false },
+        { "text": "Claude Monet", "correct": false }
+      ]
+    }
+  ]
+}
