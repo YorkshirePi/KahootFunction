@@ -1,0 +1,55 @@
+{
+  "title": "Science & Nature",
+  "questions": [
+    {
+      "question": "What gas do plants absorb from the atmosphere?",
+      "timeLimit": 15,
+      "answers": [
+        { "text": "Oxygen", "correct": false },
+        { "text": "Carbon dioxide", "correct": true },
+        { "text": "Nitrogen", "correct": false },
+        { "text": "Hydrogen", "correct": false }
+      ]
+    },
+    {
+      "question": "What is the chemical symbol for gold?",
+      "timeLimit": 15,
+      "answers": [
+        { "text": "Go", "correct": false },
+        { "text": "Gd", "correct": false },
+        { "text": "Au", "correct": true },
+        { "text": "Ag", "correct": false }
+      ]
+    },
+    {
+      "question": "How many bones are in the adult human body?",
+      "timeLimit": 20,
+      "answers": [
+        { "text": "206", "correct": true },
+        { "text": "180", "correct": false },
+        { "text": "230", "correct": false },
+        { "text": "150", "correct": false }
+      ]
+    },
+    {
+      "question": "What force keeps us anchored to the ground?",
+      "timeLimit": 15,
+      "answers": [
+        { "text": "Magnetism", "correct": false },
+        { "text": "Friction", "correct": false },
+        { "text": "Gravity", "correct": true },
+        { "text": "Tension", "correct": false }
+      ]
+    },
+    {
+      "question": "At what temperature does water boil at sea level (Celsius)?",
+      "timeLimit": 15,
+      "answers": [
+        { "text": "90°C", "correct": false },
+        { "text": "100°C", "correct": true },
+        { "text": "120°C", "correct": false },
+        { "text": "80°C", "correct": false }
+      ]
+    }
+  ]
+}
